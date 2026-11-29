@@ -2,5 +2,9 @@
 bin/**
 tmp/**
 ref/**
+target/**
 fw/**
 root/**
+.obsidian/**
+**/node_modules/**
+target/**
